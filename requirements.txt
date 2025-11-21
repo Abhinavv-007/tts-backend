@@ -1,0 +1,3 @@
+flask
+a4f-local
+flask-cors
